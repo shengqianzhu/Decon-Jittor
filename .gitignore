@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.nii*
+*.npy
+*.npz
+*.pkl
+*.pth
+*.tsv
+manifest.json
+runs/
+cache/
+.idea/
+.vscode/
+.DS_Store
+

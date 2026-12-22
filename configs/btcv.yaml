@@ -1,0 +1,18 @@
+dataset: btcv
+# spleen, right kidney, left kidney, gallbladder, esophagus, pancreas, liver, stomach
+labels: [1, 2, 3, 4, 5, 11, 6, 7]
+patch: 96
+batch_size: 2
+epochs: 100
+lr: 0.01
+momentum: 0.9
+# Reconstruction defaults, not recovered experiment settings
+seed: 2501
+model:
+  width: 48
+  depths: [2, 2, 2, 2]
+  heads: [3, 6, 12, 24]
+  window: 7
+margin: 0.3
+weights: {ce: 1.0, kd: 1.0, pgfr: 1.0, ccb: 1.0, ocb: 1.0, bgp: 1.0}
+
